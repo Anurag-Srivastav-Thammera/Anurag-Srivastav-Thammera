@@ -66,17 +66,6 @@ I’m less interested in predicting the future than in trying to build a piece o
 
 An AI operating layer for hospitals and clinicians, bringing clinical documentation, decision support, patient intelligence, research, and workflow automation into one intelligent workspace.
 
-### Svaani
-
-**Ambient Voice Intelligence**
-
-Clinical voice intelligence that transforms doctor–patient conversations into structured clinical documentation while keeping the doctor in control.
-
-### Doclave
-
-**Professional Network for Doctors**
-
-A professional clinical network where doctors,medical students can discuss, learn from, and solve real-world clinical cases together.
 
 ---
 
